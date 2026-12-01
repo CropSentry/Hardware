@@ -2,6 +2,8 @@
 
 **A fully-autonomous plant disease/condition detector that runs on solar power and features LoRa capability.**
 
+[![CropSentry Congressional App Challenge Submission Video](https://youtube.com)](https://www.youtube.com/watch?v=fN6fwanzQus)
+
 ![Introduction Image 1](https://github.com/CropSentry/Hardware/blob/main/assets/CropSentry_Image_12.PNG)
 
 --------------
